@@ -1,0 +1,12 @@
+[
+  {"id":1,"category":"Billing","priority":"P2","needs_human":false},
+  {"id":2,"category":"Technical Support","priority":"P2","needs_human":false},
+  {"id":4,"category":"Refund","priority":"P1","needs_human":false},
+  {"id":7,"category":"Complaint","priority":"P2","needs_human":false},
+  {"id":9,"category":"Billing","priority":"P2","needs_human":false},
+  {"id":16,"category":"Out of Scope","priority":"P3","needs_human":true},
+  {"id":24,"category":"Complaint","priority":"P2","needs_human":false},
+  {"id":31,"category":"Technical Support","priority":"P0","needs_human":false},
+  {"id":34,"category":"Security","priority":"P1","needs_human":false},
+  {"id":38,"category":"Product Information","priority":"P2","needs_human":false}
+]

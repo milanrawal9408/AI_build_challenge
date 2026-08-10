@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased font-sans min-h-screen selection:bg-slate-800 selection:text-white leading-relaxed text-base;
+  }
+}
+
+/* Operational SaaS Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Internal Operations Card Container */
+.saas-card {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 0.75rem;
+}
+
+.saas-card-hover {
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.saas-card-hover:hover {
+  border-color: #334155;
+  background-color: #111c35;
+}
