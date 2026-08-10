@@ -4,6 +4,8 @@ node_modules/
 server/.env
 uploaded_dataset.json
 data/uploaded_dataset.json
+evaluation_result.json
+data/evaluation_result.json
 .DS_Store
 /dist
 /build
